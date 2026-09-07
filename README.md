@@ -45,7 +45,7 @@ If you use this code and dataset, please cite:
 BibTeX:
 
 ```bibtex
-@article{Shin_2025,
+@article{shin2025applications,
   author    = {Shin, Seoleun and Lee, In-Ho and Park, Byong Chon and Song, Joo-Hyun},
   title     = {Applications of deep learning-based denoising methodologies for scanning electron microscope images},
   journal   = {Measurement Science and Technology},
