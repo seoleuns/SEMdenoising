@@ -36,9 +36,11 @@ All files in this repository, including the TIFF images under `Data/`, are cover
 
 ## Citation
 
+## Citation
+
 If you use this code and dataset, please cite:
 
-> S. Shin, I.-H. Lee, B. C. Park, and J.-H. Song, "Applications of deep learning-based denoising methodologies for scanning electron microscope images," *Measurement Science and Technology* **36**, 015406 (2024). [https://doi.org/10.1088/1361-6501/ad7e41](https://doi.org/10.1088/1361-6501/ad7e41)
+> S. Shin, I.-H. Lee, B. C. Park, and J.-H. Song, "Applications of deep learning-based denoising methodologies for scanning electron microscope images," *Meas. Sci. Technol.* **36**, 015406 (2025). [https://doi.org/10.1088/1361-6501/ad7e41](https://doi.org/10.1088/1361-6501/ad7e41)
 
 BibTeX:
 
@@ -50,8 +52,7 @@ BibTeX:
   volume    = {36},
   number    = {1},
   pages     = {015406},
-  year      = {2024},
-  month     = {oct},
+  year      = {2025},
   publisher = {IOP Publishing},
   doi       = {10.1088/1361-6501/ad7e41},
   url       = {https://doi.org/10.1088/1361-6501/ad7e41}
