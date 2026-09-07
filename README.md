@@ -33,9 +33,6 @@ All files in this repository, including the TIFF images under `Data/`, are cover
 - **Bit depth**: 8-bit (pixel values 0–255)
 - **Colored pixels**: Green/yellow pixels are instrument overlays (scale bar etc.) and may be excluded from quantitative analysis.
 
-
-## Citation
-
 ## Citation
 
 If you use this code and dataset, please cite:
