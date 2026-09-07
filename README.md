@@ -33,13 +33,10 @@ All files in this repository, including the TIFF images under `Data/`, are cover
 - **Bit depth**: 8-bit (pixel values 0–255)
 - **Colored pixels**: Green/yellow pixels are instrument overlays (scale bar etc.) and may be excluded from quantitative analysis.
 
-## Citation
-
-If you use this dataset, please cite:
 
 ## Citation
 
-If you use this dataset, please cite:
+If you use this code and dataset, please cite:
 
 > S. Shin, I.-H. Lee, B. C. Park, and J.-H. Song, "Applications of deep learning-based denoising methodologies for scanning electron microscope images," *Measurement Science and Technology* **36**, 015406 (2024). [https://doi.org/10.1088/1361-6501/ad7e41](https://doi.org/10.1088/1361-6501/ad7e41)
 
