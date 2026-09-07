@@ -37,7 +37,28 @@ All files in this repository, including the TIFF images under `Data/`, are cover
 
 If you use this dataset, please cite:
 
-S Shin, IH Lee, BC Park, JH Song: Applications of deep learning-based denoising methodologies for scanning electron microscope images, Measurement Science and Technology, 2025
-[DOI 10.1088/1361-6501/ad7e41]
+## Citation
 
-and link to this repository.
+If you use this dataset, please cite:
+
+> S. Shin, I.-H. Lee, B. C. Park, and J.-H. Song, "Applications of deep learning-based denoising methodologies for scanning electron microscope images," *Measurement Science and Technology* **36**, 015406 (2024). [https://doi.org/10.1088/1361-6501/ad7e41](https://doi.org/10.1088/1361-6501/ad7e41)
+
+BibTeX:
+
+```bibtex
+@article{Shin_2025,
+  author    = {Shin, Seoleun and Lee, In-Ho and Park, Byong Chon and Song, Joo-Hyun},
+  title     = {Applications of deep learning-based denoising methodologies for scanning electron microscope images},
+  journal   = {Measurement Science and Technology},
+  volume    = {36},
+  number    = {1},
+  pages     = {015406},
+  year      = {2024},
+  month     = {oct},
+  publisher = {IOP Publishing},
+  doi       = {10.1088/1361-6501/ad7e41},
+  url       = {https://doi.org/10.1088/1361-6501/ad7e41}
+}
+```
+
+and link to this repository [https://github.com/seoleuns/SEMdenoising](https://github.com/seoleuns/SEMdenoising).
